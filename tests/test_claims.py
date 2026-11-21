@@ -160,28 +160,28 @@ def test_the_readme_names_the_test_count_and_the_runtime_section():
 
 
 def test_top_three_and_points_statements_of_the_readme_are_computed_from_the_grid(grid):
-    """README (Spitze und Punkte): Platz 1 bis 3 mit Remis in 2 / 1 / 2 von 6 Setzplätzen gesichert häufiger (Runde 1 / 2 / 3), bei Niederlage in Runde 1 in 5 von 6 gesichert seltener;
-    Punktverlust bei Niederlage in Runde 1 um 0,12 bis 0,53 Punkte; 3 von 18 Zellen mit Remis ohne niedrigere Punkte."""
+    """README (Spitze und Punkte): Platz 1 bis 3 mit Remis in 3 / 2 / 1 von 6 Setzplätzen gesichert häufiger (Runde 1 / 2 / 3), bei Niederlage in Runde 1 in 5 von 6 gesichert seltener;
+    Punktverlust bei Niederlage in Runde 1 um 0,13 bis 0,51 Punkte; 4 von 18 Zellen mit Remis ohne niedrigere Punkte."""
     better3 = [ev.tally_win(ev.main_cells(grid, r, C.KIND_DRAW), 3)["better"] for r in C.MAIN_ROUNDS]
-    assert better3 == [2, 1, 2]
+    assert better3 == [3, 2, 1]
     assert ev.tally_win(ev.main_cells(grid, 1, C.KIND_LOSE), 3)["worse"] == 5
     c1 = ev.main_cells(grid, 1, C.KIND_DRAW)[0]
-    assert (c1["top3_h"], c1["top3_g"]) == (138, 170) and ev.win_class(c1, 3) == "better"
-    assert (ev.main_cells(grid, 1, C.KIND_LOSE)[0]["top3_h"], ev.main_cells(grid, 1, C.KIND_LOSE)[0]["top3_g"]) == (138, 75)
+    assert (c1["top3_h"], c1["top3_g"]) == (137, 166) and ev.win_class(c1, 3) == "better"
+    assert (ev.main_cells(grid, 1, C.KIND_LOSE)[0]["top3_h"], ev.main_cells(grid, 1, C.KIND_LOSE)[0]["top3_g"]) == (137, 69)
     loss = [c["hpts"] - c["gpts"] for c in ev.main_cells(grid, 1, C.KIND_LOSE)]
-    assert (ev.de(min(loss)), ev.de(max(loss))) == ("0,12", "0,53")
+    assert (ev.de(min(loss)), ev.de(max(loss))) == ("0,13", "0,51")
     draw_cells = [c for r in C.MAIN_ROUNDS for c in ev.main_cells(grid, r, C.KIND_DRAW)]
-    assert sum(1 for c in draw_cells if not c["gpts"] < c["hpts"]) == 3 and len(draw_cells) == 18
-    for text in ("Platz 1 bis 3 mit Remis: in Runde 1 in 2 von 6 Setzplätzen gesichert häufiger (Setzplatz 1: 138 → 170 von 300 Feldern), in Runde 2 in 1 von 6, in Runde 3 in 2 von 6",
-                 "bei Niederlage in Runde 1 in 5 von 6 gesichert seltener (Setzplatz 1: 138 → 75)", "im Mittel 0,12 bis 0,53 Punkte weniger", "Mit Remis sind die Punkte in 3 von 18 Zellen nicht niedriger"):
+    assert sum(1 for c in draw_cells if not c["gpts"] < c["hpts"]) == 4 and len(draw_cells) == 18
+    for text in ("Platz 1 bis 3 mit Remis: in Runde 1 in 3 von 6 Setzplätzen gesichert häufiger (Setzplatz 1: 137 → 166 von 300 Feldern), in Runde 2 in 2 von 6, in Runde 3 in 1 von 6",
+                 "bei Niederlage in Runde 1 in 5 von 6 gesichert seltener (Setzplatz 1: 137 → 69)", "im Mittel 0,13 bis 0,51 Punkte weniger", "Mit Remis sind die Punkte in 4 von 18 Zellen nicht niedriger"):
         assert text in README, text
 
 
 def test_the_three_open_cells_of_the_spread_series_are_the_ones_the_readme_names(grid):
     open_cells = [(c["spread"], c["seat"]) for c in ev.sens_cells(grid, "spread") if ev.classify(c) == "open"]
     mid = C.MAIN["n"] // 2
-    assert sorted(open_cells) == sorted([(200, mid), (300, 8), (300, mid)])
-    assert "die drei offenen Zellen der Streuungsreihe liegen bei Streuung 200 (Feldmitte) und 300 (Setzplatz 8 und Feldmitte)" in README
+    assert sorted(open_cells) == sorted([(200, mid), (300, mid)])
+    assert "die zwei offenen Zellen der Streuungsreihe liegen bei Streuung 200 und 300, jeweils in der Feldmitte" in README
 
 
 def test_preset_and_sidebar_texts_do_not_overstate():

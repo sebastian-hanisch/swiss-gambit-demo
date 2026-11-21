@@ -12,15 +12,15 @@ Vehikel ist das **Schweizer System** mit der Paarungs-Engine der `schweizer-syst
 
 Alle Zahlen: Mittel über 300 gleiche Felder (Feld-Zufalls-Seeds 1000 bis 1299), 32 Spieler, 7 Runden, Elo-Streuung 150, Gleichstand beim Endplatz gemittelt, Remis kommen in den Partien nicht vor (außer dem absichtlichen).
 
-- **Im Mittel schadet die einfache Strategie in den meisten Zellen (Setzplatz 32 mit Remis nützt).** Über alle 36 Zellen der Hauptreihe (3 Gambit-Runden × 2 Arten × 6 Setzplätze) ist der mittlere Endplatz mit Gambit in **31 von 36** Zellen gesichert schlechter als ehrlich, in 3 gesichert besser und in 2 offen
-  (Gesichert besser nur in: Setzplatz 32, Runde 1, Remis; Setzplatz 32, Runde 2, Remis; Setzplatz 32, Runde 3, Remis). Bei Niederlage in Runde 1 liegt die Verschlechterung für Setzplatz 1, 2, 4, 8, 16 und 32 zwischen +0,45 und +2,13 Plätzen (Tabelle unten).
+- **Im Mittel schadet die einfache Strategie in den meisten Zellen (Setzplatz 32 mit Remis nützt in Runde 2 und 3).** Über alle 36 Zellen der Hauptreihe (3 Gambit-Runden × 2 Arten × 6 Setzplätze) ist der mittlere Endplatz mit Gambit in **30 von 36** Zellen gesichert schlechter als ehrlich, in 2 gesichert besser und in 4 offen
+  (Gesichert besser nur in: Setzplatz 32, Runde 2, Remis; Setzplatz 32, Runde 3, Remis). Bei Niederlage in Runde 1 liegt die Verschlechterung für Setzplatz 1, 2, 4, 8, 16 und 32 zwischen +0,50 und +2,15 Plätzen (Tabelle unten).
 - **Er bringt schwächere Gegner, aber nicht genug.** Bei Niederlage in Runde 1 sind die Gegner im Mittel schwächer in 6 von 6 Setzplätzen (alle Runden), in 6 von 6 (nach der Gambit-Runde); beim Remis in Runde 1 in 3 von 6 bzw. 3 von 6.
-  Die Punkte liegen im Mittel niedriger in 18 von 18 Zellen mit Niederlage und in 15 von 18 Zellen mit Remis; dass der Gewinn an Gegnerstärke den Punktverlust der absichtlichen Partie nicht aufwiegt, ist die Lesart dieser Zahlen, keine Ursachenmessung.
-- **Die Spitze: bei Niederlage sinkt auch sie gesichert; bei Remis ist der alleinige Turniersieg nicht gesichert häufiger, Platz 1 bis 3 aber in einem Teil der Setzplätze.** Alleiniger Turniersieg Setzplatz 1, Runde 1: Niederlage 42 → 4 von 300 (nur Gambit 4, nur ehrlich 42; seltener); Remis 42 → 51 von 300 (nur Gambit 38, nur ehrlich 29; offen). Setzplatz 2 mit Remis: 17 → 27 von 300 (nur Gambit 22, nur ehrlich 12; offen).
+  Die Punkte liegen im Mittel niedriger in 18 von 18 Zellen mit Niederlage und in 14 von 18 Zellen mit Remis; dass der Gewinn an Gegnerstärke den Punktverlust der absichtlichen Partie nicht aufwiegt, ist die Lesart dieser Zahlen, keine Ursachenmessung.
+- **Die Spitze: bei Niederlage sinkt auch sie gesichert; bei Remis ist der alleinige Turniersieg nicht gesichert häufiger, Platz 1 bis 3 aber in einem Teil der Setzplätze.** Alleiniger Turniersieg Setzplatz 1, Runde 1: Niederlage 37 → 1 von 300 (nur Gambit 1, nur ehrlich 37; seltener); Remis 37 → 49 von 300 (nur Gambit 40, nur ehrlich 28; offen). Setzplatz 2 mit Remis: 27 → 29 von 300 (nur Gambit 25, nur ehrlich 23; offen).
   Über die Setzplätze, Runde 1: Niederlage in 0 häufiger, 3 seltener, 3 offen; Remis in 0 häufiger, 0 seltener, 6 offen (alleiniger Turniersieg, gepaart gezählt). Bei Niederlage sinkt die Zahl der alleinigen Turniersiege gesichert; bei Remis ist der Unterschied nicht gesichert (die ungepaarten Zählungen steigen bei Setzplatz 1 und 2, gepaart ist der Abstand klein gegen seine Streuung).
-  Platz 1 bis 3 mit Remis: in Runde 1 in 2 von 6 Setzplätzen gesichert häufiger (Setzplatz 1: 138 → 170 von 300 Feldern), in Runde 2 in 1 von 6, in Runde 3 in 2 von 6; bei Niederlage in Runde 1 in 5 von 6 gesichert seltener (Setzplatz 1: 138 → 75). Gezählt wie beim Turniersieg, gepaart, als Vorzeichentest-Näherung.
-- **Ein einzelnes Feld täuscht.** Setzplatz 1, Runde 1, Niederlage: Median +0,25 Plätze, Mittel +2,13; Gambit besser in 69, gleich in 81, schlechter in 150 von 300 Feldern.
-- **Bei Niederlage in Runde 1 bleibt das Vorzeichen über Feldgröße, Rundenzahl und Streuung im gemessenen Bereich** (Setzplätze 1, 4, 8 und Feldmitte, je Zelle 150 Felder): 31 von 33 Zellen (Feldgröße und Rundenzahl) und 17 von 20 Zellen (Elo-Streuung) sind gesichert schlechter, 0 bzw. 0 gesichert besser (Änderung +0,66 bis +3,78 Plätze bzw. -0,02 bis +4,78 Plätze). Die Größe bleibt nicht gleich: die drei offenen Zellen der Streuungsreihe liegen bei Streuung 200 (Feldmitte) und 300 (Setzplatz 8 und Feldmitte).
+  Platz 1 bis 3 mit Remis: in Runde 1 in 3 von 6 Setzplätzen gesichert häufiger (Setzplatz 1: 137 → 166 von 300 Feldern), in Runde 2 in 2 von 6, in Runde 3 in 1 von 6; bei Niederlage in Runde 1 in 5 von 6 gesichert seltener (Setzplatz 1: 137 → 69). Gezählt wie beim Turniersieg, gepaart, als Vorzeichentest-Näherung.
+- **Ein einzelnes Feld täuscht.** Setzplatz 1, Runde 1, Niederlage: Median +0,50 Plätze, Mittel +2,07; Gambit besser in 74, gleich in 65, schlechter in 161 von 300 Feldern.
+- **Bei Niederlage in Runde 1 bleibt das Vorzeichen über Feldgröße, Rundenzahl und Streuung im gemessenen Bereich** (Setzplätze 1, 4, 8 und Feldmitte, je Zelle 150 Felder): 30 von 33 Zellen (Feldgröße und Rundenzahl) und 18 von 20 Zellen (Elo-Streuung) sind gesichert schlechter, 0 bzw. 0 gesichert besser (Änderung +0,38 bis +3,91 Plätze bzw. +0,03 bis +4,74 Plätze). Die Größe bleibt nicht gleich: die zwei offenen Zellen der Streuungsreihe liegen bei Streuung 200 und 300, jeweils in der Feldmitte.
 
 ## Warum dieses Problem
 
@@ -34,7 +34,7 @@ und den Befund, dass die einfache Strategie in allen vier Fällen um 1,2 bis 2,0
 
 - **Richtung bestätigt, Größe leicht anders.** Neu gemessen, Niederlage in Runde 1 (Setzplatz 1 / 4 / 8 / 16): ehrlich 4,42 / 7,61 / 9,68 / 15,23 gegen Gambit 6,55 / 9,57 / 11,75 / 17,13, also Änderungen von +2,13 / +1,96 / +2,06 / +1,89 Plätzen statt der +1,73 / +2,02 / +1,23 / +1,85 der Vormessung (aus deren Zahlen gerechnet). Der Gambit schadet in allen vier Setzplätzen, wie die Vormessung es erwarten ließ; die Vormessung nannte „1,2 bis 2,0 Plätze“, hier sind es +1,89 bis +2,13. Der Unterschied liegt bei Setzplatz 8 am größten; die Standardfehler dieser Reihe sind 0,30 bis 0,46 Plätze, andere Felder und anderer Zufallsgenerator genügen also als Erklärung (eine Deutung, nicht eigens geprüft).
 - **Andere Zufallszahlen.** Die Vormessung würfelte die Partien in der Reihenfolge der Paarungen (Python-`random`); hier hängt die Zufallszahl einer Partie nur an (Feld, Runde, Paar der Setzplätze), und der Generator ist SplitMix64 (plattformfest). Ehrlich und Gambit spielen dadurch dieselben Zahlen, wo sich dieselben Spieler treffen; die Zahlen sind nicht Zelle für Zelle mit der Vormessung vergleichbar.
-- **Neu gegenüber der Vormessung:** Gambit in Runde 2 und 3, die Art Remis, die Gegnerstärke, die Chance auf den alleinigen Turniersieg und auf Platz 1 bis 3, die Verteilung über die Felder, Setzplatz 2 und 32, Feldgrößen 16 und 24, Rundenzahlen 5 und 9, Streuungen 50, 100, 200 und 300. Zur Siegchance fand sich: Niederlage in Runde 1 senkt die alleinigen Turniersiege von Setzplatz 1 gesichert (42 → 4 von 300 (nur Gambit 4, nur ehrlich 42; seltener)); Remis nicht gesichert (42 → 51 von 300 (nur Gambit 38, nur ehrlich 29; offen)). In der Vormessung stand dazu nichts.
+- **Neu gegenüber der Vormessung:** Gambit in Runde 2 und 3, die Art Remis, die Gegnerstärke, die Chance auf den alleinigen Turniersieg und auf Platz 1 bis 3, die Verteilung über die Felder, Setzplatz 2 und 32, Feldgrößen 16 und 24, Rundenzahlen 5 und 9, Streuungen 50, 100, 200 und 300. Zur Siegchance fand sich: Niederlage in Runde 1 senkt die alleinigen Turniersiege von Setzplatz 1 gesichert (37 → 1 von 300 (nur Gambit 1, nur ehrlich 37; seltener)); Remis nicht gesichert (37 → 49 von 300 (nur Gambit 40, nur ehrlich 28; offen)). In der Vormessung stand dazu nichts.
 - **„Remis“ in der Vormessung** meinte den gemittelten Gleichstand beim Endplatz; Remis in den Partien gab es dort ebenso wenig wie hier (außer dem absichtlichen der Art „Remis“).
 - **`ss_scenario.py` nicht kopiert.** Der Auftrag sah die Kopie der nötigen `ss_*.py` vor; `ss_scenario.py` zieht die Matching-Engine und damit networkx nach, die Paarung braucht sie nicht. Elo-Erwartung und Mittelwert der Stärken (2000) sind in `sga_scenario.py` und `sga_constants.py` neu geschrieben; `tests/test_copies.py` prüft beides gegen den Text der Quelle.
 - **Feldgrößen nur gerade (16 bis 32).** Die Vormessung rechnete nur mit 32 Spielern; bei ungerader Zahl bekäme einer ein Freilos, das hier nicht modelliert ist.
@@ -55,7 +55,7 @@ Der Endplatz ist $1 + |\{i : P_i > P_g\}| + \tfrac12 |\{i \ne g : P_i = P_g\}|$ 
   Empfindlichkeitsreihen (Runde 1, Niederlage, je Zelle 150 Felder, die ersten 150 der 300): Feldgröße 16, 24, 32 × Rundenzahl 5, 7, 9 (Streuung 150) und Streuung 50, 100, 150, 200, 300 (32 Spieler, 7 Runden); Setzplätze 1, 4, 8 und die Feldmitte. Die Zellen mit 32 Spielern, 7 Runden und Streuung 150 kommen aus der Hauptreihe (300 Felder).
   Wanduhrzeit der Messreihen: 3386 s mit 10 Prozessen (gemessen beim Bau auf einem ausgelasteten Rechner, nicht verallgemeinerbar).
 - **„Gesichert“.** Das Mittel der Platzänderung liegt mehr als zwei Standardfehler von null entfernt (Standardfehler über die Felder, gepaart). Das ist eine Lesehilfe, keine Korrektur für die vielen Zellen.
-- **Live-Beispiel.** Ein Feld, zwei Turniere (ehrlich/Gambit), gemessen beim Bau auf einem ausgelasteten Rechner: 0,4 s (16 Spieler, 5 Runden) bis 3,7 s (32 Spieler, 9 Runden); dieselbe Rechnung wie je Feld der Messreihen (`field_cells`, Test `test_grid.py`). Das Beispiel-Feld der Voreinstellung ist das Feld der Hauptreihe, dessen Platzänderung für Setzplatz 1 (Runde 1, Niederlage) dem Mittel am nächsten liegt: Seed 1198, Platz 2,0 ehrlich, Platz 4,5 mit Gambit
+- **Live-Beispiel.** Ein Feld, zwei Turniere (ehrlich/Gambit), gemessen beim Bau auf einem ausgelasteten Rechner: 0,4 s (16 Spieler, 5 Runden) bis 3,7 s (32 Spieler, 9 Runden); dieselbe Rechnung wie je Feld der Messreihen (`field_cells`, Test `test_grid.py`). Das Beispiel-Feld der Voreinstellung ist das Feld der Hauptreihe, dessen Platzänderung für Setzplatz 1 (Runde 1, Niederlage) dem Mittel am nächsten liegt: Seed 1019, Platz 2,0 ehrlich, Platz 4,5 mit Gambit
   (Mittel aller Felder +2,13); gewählt nach dem Mittel, nicht nach dem Aussehen.
 
 ## Befunde (gemessen, keine Behauptungen)
@@ -66,23 +66,23 @@ Bedingungen stehen in jeder Überschrift. Jede Tabellenzeile und jede Kernzahl d
 
 | Setzplatz | Endplatz ehrlich | Endplatz Gambit | Änderung | Urteil | Punkte ehrlich / Gambit |
 |---|---|---|---|---|---|
-| 1 | 4,42 | 6,55 | +2,13 ± 0,61 | schlechter | 5,45 / 4,91 |
-| 2 | 6,12 | 8,06 | +1,94 ± 0,71 | schlechter | 5,08 / 4,66 |
-| 4 | 7,61 | 9,57 | +1,96 ± 0,68 | schlechter | 4,77 / 4,41 |
-| 8 | 9,68 | 11,75 | +2,06 ± 0,84 | schlechter | 4,43 / 4,11 |
-| 16 | 15,23 | 17,13 | +1,89 ± 0,93 | schlechter | 3,67 / 3,41 |
-| 32 | 28,66 | 29,11 | +0,45 ± 0,27 | schlechter | 1,52 / 1,40 |
+| 1 | 4,58 | 6,65 | +2,07 ± 0,66 | schlechter | 5,41 / 4,90 |
+| 2 | 5,84 | 7,99 | +2,15 ± 0,71 | schlechter | 5,14 / 4,68 |
+| 4 | 7,38 | 9,21 | +1,83 ± 0,72 | schlechter | 4,80 / 4,48 |
+| 8 | 10,10 | 11,65 | +1,55 ± 0,76 | schlechter | 4,35 / 4,12 |
+| 16 | 15,44 | 17,37 | +1,92 ± 0,93 | schlechter | 3,64 / 3,38 |
+| 32 | 28,52 | 29,02 | +0,50 ± 0,26 | schlechter | 1,53 / 1,40 |
 
 **Urteile über alle Gambit-Runden und Arten** (je Zeile 6 Setzplätze; „schlechter / offen / besser“ = Zahl der Setzplätze, in denen der Gambit gesichert schlechter ist, sich nicht von null unterscheidet oder gesichert besser ist; Änderung = kleinste bis größte mittlere Platzänderung; letzte Spalte: Zahl der Setzplätze, in denen der Gambit den alleinigen Turniersieg in gesichert mehr, offen vielen oder gesichert weniger Feldern erreicht, gepaart gezählt, Vorzeichentest-Näherung mit zwei Wurzeln aus der Zahl der abweichenden Felder; Setzplätze ohne Turniersieg zählen als offen):
 
 | Gambit-Runde | Art | schlechter | offen | besser | Änderung | Alleiniger Sieg: häufiger / offen / seltener |
 |---|---|---|---|---|---|---|
-| 1 | Niederlage | 6 | 0 | 0 | +0,45 bis +2,13 | 0 / 3 / 3 |
-| 1 | Remis | 5 | 0 | 1 | -0,90 bis +2,62 | 0 / 6 / 0 |
-| 2 | Niederlage | 6 | 0 | 0 | +0,42 bis +2,70 | 0 / 3 / 3 |
-| 2 | Remis | 4 | 1 | 1 | -1,12 bis +2,67 | 0 / 6 / 0 |
-| 3 | Niederlage | 6 | 0 | 0 | +0,43 bis +2,55 | 0 / 3 / 3 |
-| 3 | Remis | 4 | 1 | 1 | -0,99 bis +1,90 | 0 / 6 / 0 |
+| 1 | Niederlage | 6 | 0 | 0 | +0,50 bis +2,15 | 0 / 3 / 3 |
+| 1 | Remis | 4 | 2 | 0 | -0,67 bis +2,01 | 0 / 6 / 0 |
+| 2 | Niederlage | 6 | 0 | 0 | +0,51 bis +2,69 | 0 / 3 / 3 |
+| 2 | Remis | 4 | 1 | 1 | -1,21 bis +2,40 | 0 / 6 / 0 |
+| 3 | Niederlage | 6 | 0 | 0 | +0,31 bis +2,65 | 0 / 3 / 3 |
+| 3 | Remis | 4 | 1 | 1 | -1,01 bis +2,05 | 1 / 5 / 0 |
 
 Das sind zusammen 36 Zellen: in **31 von 36** Zellen gesichert schlechter, 3 gesichert besser, 2 offen.
 
@@ -90,55 +90,55 @@ Das sind zusammen 36 Zellen: in **31 von 36** Zellen gesichert schlechter, 3 ges
 
 | Art | Setzplatz | Gegner alle Runden | Änderung | Gegner nach der Gambit-Runde | Änderung |
 |---|---|---|---|---|---|
-| Niederlage | 1 | 2073 / 2023 | -51 | 2087 / 2027 | -59 |
-| Niederlage | 2 | 2064 / 2010 | -54 | 2078 / 2015 | -63 |
-| Niederlage | 4 | 2033 / 1988 | -46 | 2046 / 1993 | -53 |
-| Niederlage | 8 | 2014 / 1961 | -53 | 2032 / 1970 | -62 |
-| Niederlage | 16 | 1984 / 1918 | -66 | 2034 / 1957 | -77 |
-| Niederlage | 32 | 1928 / 1916 | -12 | 1915 / 1902 | -14 |
-| Remis | 1 | 2073 / 2064 | -9 | 2087 / 2076 | -11 |
-| Remis | 2 | 2064 / 2059 | -5 | 2078 / 2072 | -6 |
-| Remis | 4 | 2033 / 2041 | +8 | 2046 / 2055 | +9 |
-| Remis | 8 | 2014 / 2021 | +7 | 2032 / 2040 | +8 |
-| Remis | 16 | 1984 / 1963 | -21 | 2034 / 2009 | -25 |
-| Remis | 32 | 1928 / 1942 | +14 | 1915 / 1931 | +16 |
+| Niederlage | 1 | 2074 / 2020 | -54 | 2087 / 2024 | -63 |
+| Niederlage | 2 | 2062 / 2008 | -54 | 2076 / 2013 | -63 |
+| Niederlage | 4 | 2034 / 1987 | -47 | 2047 / 1992 | -55 |
+| Niederlage | 8 | 2012 / 1959 | -53 | 2030 / 1968 | -61 |
+| Niederlage | 16 | 1983 / 1916 | -67 | 2032 / 1954 | -78 |
+| Niederlage | 32 | 1930 / 1919 | -11 | 1918 / 1905 | -13 |
+| Remis | 1 | 2074 / 2062 | -12 | 2087 / 2073 | -14 |
+| Remis | 2 | 2062 / 2058 | -5 | 2076 / 2070 | -5 |
+| Remis | 4 | 2034 / 2042 | +8 | 2047 / 2056 | +9 |
+| Remis | 8 | 2012 / 2021 | +9 | 2030 / 2040 | +10 |
+| Remis | 16 | 1983 / 1962 | -21 | 2032 / 2007 | -24 |
+| Remis | 32 | 1930 / 1943 | +13 | 1918 / 1933 | +15 |
 
-Niederlage in Runde 1: Gegner im Mittel schwächer in 6 von 6 Setzplätzen (alle Runden), in 6 von 6 (nach der Gambit-Runde); Änderung bei Niederlage zwischen -66 und -12 Elo (alle Runden).
+Niederlage in Runde 1: Gegner im Mittel schwächer in 6 von 6 Setzplätzen (alle Runden), in 6 von 6 (nach der Gambit-Runde); Änderung bei Niederlage zwischen -67 und -11 Elo (alle Runden).
 Remis in Runde 1: Gegner im Mittel schwächer in 3 von 6 Setzplätzen (alle Runden), in 3 von 6 (nach der Gambit-Runde).
 
-**Verteilung** (Setzplatz 1, Runde 1, Niederlage, 300 Felder): Mittel +2,13 Plätze, Median +0,25, Standardabweichung 5,25; Gambit besser in 69, gleich in 81, schlechter in 150 Feldern. Punkte 5,45 / 4,91 (ehrlich / Gambit). Turniersieg 14,0 % / 1,3 %, Platz 1 bis 3 46,0 % / 25,0 % (ehrlich / Gambit; Gleichstand gemittelt, „Platz höchstens k“).
+**Verteilung** (Setzplatz 1, Runde 1, Niederlage, 300 Felder): Mittel +2,07 Plätze, Median +0,50, Standardabweichung 5,74; Gambit besser in 74, gleich in 65, schlechter in 161 Feldern. Punkte 5,41 / 4,90 (ehrlich / Gambit). Turniersieg 12,3 % / 0,3 %, Platz 1 bis 3 45,7 % / 23,0 % (ehrlich / Gambit; Gleichstand gemittelt, „Platz höchstens k“).
 
 **Empfindlichkeit: Feldgröße und Rundenzahl** (Runde 1, Niederlage, Streuung 150; Änderung ± zwei Standardfehler):
 
 | Feld | Felder | Setzplatz 1 | Setzplatz 4 | Setzplatz 8 | Feldmitte (n/2) |
 |---|---|---|---|---|---|
-| 16 Spieler, 5 Runden | 150 | +2,00 ± 0,61 | +1,74 ± 0,66 | +1,42 ± 0,71 | (= Platz 8) |
-| 16 Spieler, 7 Runden | 150 | +1,13 ± 0,51 | +1,45 ± 0,67 | +1,52 ± 0,67 | (= Platz 8) |
-| 16 Spieler, 9 Runden | 150 | +0,96 ± 0,51 | +0,83 ± 0,58 | +1,40 ± 0,62 | (= Platz 8) |
-| 24 Spieler, 5 Runden | 150 | +1,88 ± 0,77 | +3,26 ± 0,93 | +2,28 ± 0,96 | +1,72 ± 1,07 |
-| 24 Spieler, 7 Runden | 150 | +1,29 ± 0,69 | +2,08 ± 0,88 | +1,85 ± 0,92 | +1,18 ± 1,03 |
-| 24 Spieler, 9 Runden | 150 | +1,06 ± 0,58 | +2,11 ± 0,78 | +1,48 ± 0,91 | +0,66 ± 0,97 |
-| 32 Spieler, 5 Runden | 150 | +2,84 ± 1,03 | +3,51 ± 1,11 | +3,78 ± 1,21 | +1,60 ± 1,20 |
-| 32 Spieler, 7 Runden | 300 | +2,13 ± 0,61 | +1,96 ± 0,68 | +2,06 ± 0,84 | +1,89 ± 0,93 |
-| 32 Spieler, 9 Runden | 150 | +1,39 ± 0,76 | +2,61 ± 0,93 | +1,08 ± 1,10 | +1,62 ± 1,24 |
+| 16 Spieler, 5 Runden | 150 | +1,92 ± 0,60 | +1,81 ± 0,67 | +1,45 ± 0,70 | (= Platz 8) |
+| 16 Spieler, 7 Runden | 150 | +1,15 ± 0,52 | +1,66 ± 0,68 | +1,45 ± 0,66 | (= Platz 8) |
+| 16 Spieler, 9 Runden | 150 | +0,82 ± 0,43 | +1,10 ± 0,65 | +1,57 ± 0,66 | (= Platz 8) |
+| 24 Spieler, 5 Runden | 150 | +2,04 ± 0,76 | +3,17 ± 0,91 | +2,12 ± 0,98 | +1,63 ± 1,08 |
+| 24 Spieler, 7 Runden | 150 | +1,45 ± 0,65 | +1,55 ± 0,88 | +1,65 ± 0,87 | +1,24 ± 1,02 |
+| 24 Spieler, 9 Runden | 150 | +1,03 ± 0,57 | +1,35 ± 0,85 | +1,19 ± 1,00 | +0,38 ± 1,02 |
+| 32 Spieler, 5 Runden | 150 | +3,11 ± 1,10 | +2,97 ± 1,10 | +3,91 ± 1,10 | +2,88 ± 1,31 |
+| 32 Spieler, 7 Runden | 300 | +2,07 ± 0,66 | +1,83 ± 0,72 | +1,55 ± 0,76 | +1,92 ± 0,93 |
+| 32 Spieler, 9 Runden | 150 | +1,65 ± 0,82 | +0,79 ± 0,84 | +1,29 ± 1,07 | +1,05 ± 1,25 |
 
-31 von 33 Zellen (Feldgröße und Rundenzahl) gesichert schlechter, 0 gesichert besser, 2 offen; Änderung +0,66 bis +3,78 Plätze.
+30 von 33 Zellen (Feldgröße und Rundenzahl) gesichert schlechter, 0 gesichert besser, 3 offen; Änderung +0,38 bis +3,91 Plätze.
 
 **Empfindlichkeit: Elo-Streuung** (Runde 1, Niederlage, 32 Spieler, 7 Runden):
 
 | Streuung | Felder | Setzplatz 1 | Setzplatz 4 | Setzplatz 8 | Feldmitte (n/2) |
 |---|---|---|---|---|---|
-| σ = 50 | 150 | +3,37 ± 1,48 | +2,52 ± 1,18 | +4,78 ± 1,44 | +2,51 ± 1,35 |
-| σ = 100 | 150 | +2,59 ± 0,98 | +2,80 ± 1,03 | +2,17 ± 1,32 | +3,37 ± 1,52 |
-| σ = 150 | 300 | +2,13 ± 0,61 | +1,96 ± 0,68 | +2,06 ± 0,84 | +1,89 ± 0,93 |
-| σ = 200 | 150 | +1,58 ± 0,83 | +1,53 ± 0,85 | +1,87 ± 1,02 | +0,26 ± 1,32 |
-| σ = 300 | 150 | +1,54 ± 0,52 | +1,67 ± 0,82 | -0,02 ± 0,98 | +0,32 ± 1,10 |
+| σ = 50 | 150 | +4,74 ± 1,45 | +1,97 ± 1,17 | +3,63 ± 1,34 | +2,64 ± 1,32 |
+| σ = 100 | 150 | +2,52 ± 1,06 | +3,13 ± 1,10 | +3,13 ± 1,30 | +2,75 ± 1,33 |
+| σ = 150 | 300 | +2,07 ± 0,66 | +1,83 ± 0,72 | +1,55 ± 0,76 | +1,92 ± 0,93 |
+| σ = 200 | 150 | +1,45 ± 0,66 | +1,55 ± 0,96 | +1,81 ± 1,03 | +0,03 ± 1,21 |
+| σ = 300 | 150 | +1,40 ± 0,56 | +1,10 ± 0,79 | +1,57 ± 0,95 | +0,04 ± 1,17 |
 
-17 von 20 Zellen (Elo-Streuung) gesichert schlechter, 0 gesichert besser, 3 offen; Änderung -0,02 bis +4,78 Plätze.
+18 von 20 Zellen (Elo-Streuung) gesichert schlechter, 0 gesichert besser, 2 offen; Änderung +0,03 bis +4,74 Plätze.
 
-**Lesart der Zahlen (Deutung, nicht als Ursache gemessen).** Mit Niederlage entgeht dem Spieler in dieser Partie der Erwartungswert seiner Punkte; insgesamt sind es bei Niederlage in Runde 1 im Mittel 0,12 bis 0,53 Punkte weniger (Tabelle oben). Die Punkte liegen im Mittel niedriger in 18 von 18 Zellen mit Niederlage, in 15 von 18 Zellen mit Remis. Die Gegner werden mit Niederlage in Runde 1 im Mittel um -66 bis -12 Elo schwächer (alle Runden),
-das holt im Mittel nur einen Teil dieser Punkte zurück, und der Platz wird schlechter. Mit Remis sind die Punkte in 3 von 18 Zellen nicht niedriger, die Gegner sind im Mittel nur in 3 von 6 Setzplätzen schwächer, und für die Chance auf den alleinigen Turniersieg ist bei Remis kein gesicherter Unterschied zu sehen (Setzplatz 1: 42 → 51 von 300 (nur Gambit 38, nur ehrlich 29; offen)); Platz 1 bis 3 ist bei Remis in einem Teil der Setzplätze gesichert häufiger (siehe oben). Ob ein Gambit die Streuung der Endplätze vergrößert und deshalb die Spitze erreichen kann, ist als Ursache hier nicht gemessen.
-**Was die Messung belegt:** Für diese einfache Strategie ist der mittlere Endplatz mit Gambit in den gezählten Zellen schlechter, nicht besser. Das gilt für Runde 1 mit Niederlage in den gemessenen Feldern (16 bis 32 Spieler, 5 bis 9 Runden, Streuung 50 bis 300; Setzplätze 1, 4, 8 und Feldmitte) und für die Gambit-Runden 2 und 3 und die Art Remis nur im Feld der Hauptreihe (32 Spieler, 7 Runden, Streuung 150); gesichert besser ist er nur in: Setzplatz 32, Runde 1, Remis; Setzplatz 32, Runde 2, Remis; Setzplatz 32, Runde 3, Remis. **Was sie nicht belegt:** dass ein gezielter Gambit (Gegnerwahl, Zeitpunkt) oder ein Gambit unter anderen Tiebreaks oder mit Remis in den Partien nicht lohnt, und dass ein Preis an einem bestimmten Platz anders zu bewerten wäre.
+**Lesart der Zahlen (Deutung, nicht als Ursache gemessen).** Mit Niederlage entgeht dem Spieler in dieser Partie der Erwartungswert seiner Punkte; insgesamt sind es bei Niederlage in Runde 1 im Mittel 0,13 bis 0,51 Punkte weniger (Tabelle oben). Die Punkte liegen im Mittel niedriger in 18 von 18 Zellen mit Niederlage, in 14 von 18 Zellen mit Remis. Die Gegner werden mit Niederlage in Runde 1 im Mittel um -67 bis -11 Elo schwächer (alle Runden),
+das holt im Mittel nur einen Teil dieser Punkte zurück, und der Platz wird schlechter. Mit Remis sind die Punkte in 4 von 18 Zellen nicht niedriger, die Gegner sind im Mittel nur in 3 von 6 Setzplätzen schwächer, und für die Chance auf den alleinigen Turniersieg ist bei Remis kein gesicherter Unterschied zu sehen (Setzplatz 1: 37 → 49 von 300 (nur Gambit 40, nur ehrlich 28; offen)); Platz 1 bis 3 ist bei Remis in einem Teil der Setzplätze gesichert häufiger (siehe oben). Ob ein Gambit die Streuung der Endplätze vergrößert und deshalb die Spitze erreichen kann, ist als Ursache hier nicht gemessen.
+**Was die Messung belegt:** Für diese einfache Strategie ist der mittlere Endplatz mit Gambit in den gezählten Zellen schlechter, nicht besser. Das gilt für Runde 1 mit Niederlage in den gemessenen Feldern (16 bis 32 Spieler, 5 bis 9 Runden, Streuung 50 bis 300; Setzplätze 1, 4, 8 und Feldmitte) und für die Gambit-Runden 2 und 3 und die Art Remis nur im Feld der Hauptreihe (32 Spieler, 7 Runden, Streuung 150); gesichert besser ist er nur in: Setzplatz 32, Runde 2, Remis; Setzplatz 32, Runde 3, Remis. **Was sie nicht belegt:** dass ein gezielter Gambit (Gegnerwahl, Zeitpunkt) oder ein Gambit unter anderen Tiebreaks oder mit Remis in den Partien nicht lohnt, und dass ein Preis an einem bestimmten Platz anders zu bewerten wäre.
 
 ## Abgrenzung
 

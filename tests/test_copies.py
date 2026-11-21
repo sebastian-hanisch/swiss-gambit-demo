@@ -6,7 +6,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 SS = "schweizer-system-demo"
-SOURCES = {f"{name}.py": (SS, f"{name}.py") for name in ("ss_blossom", "ss_bracket", "ss_colour", "ss_compat", "ss_engine", "ss_model", "ss_quality")}
+SOURCES = {f"{name}.py": (SS, f"{name}.py") for name in ("ss_blossom", "ss_bracket", "ss_chain", "ss_colour", "ss_compat", "ss_engine", "ss_model", "ss_quality")}
 SOURCES["sga_rng.py"] = ("sebastianhanisch-website/tools/templates", "rng_splitmix64_exact.py")
 
 
