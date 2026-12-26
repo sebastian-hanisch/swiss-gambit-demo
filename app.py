@@ -214,7 +214,7 @@ st.markdown(
     """
 | Annahme | Was passiert, wenn sie verletzt ist | Wer setzt an |
 |---|---|---|
-| **Eine einfache Strategie:** feste Runde, feste Art, der Spieler wählt keinen Gegner | Ein gezielter Gambit (Zeitpunkt und Gegnerwahl nach dem Stand des Turniers) ist **nicht gemessen**; laut Suchausschnitten der Literatur (nicht im Volltext gelesen) kann sich ein Gambit unter bestimmten Bedingungen lohnen | `schweizer-system-demo` (die Paarung selbst), Literaturhinweis unten |
+| **Eine einfache Strategie:** feste Runde, feste Art, der Spieler wählt keinen Gegner | Ein gezielter Gambit (Zeitpunkt und Gegnerwahl nach dem Stand des Turniers) ist hier **nicht gemessen**; Cseh u. a. untersuchen ihn in einem anderen Modell und finden bei zufälligen Ergebnissen im Mittel keinen Gewinn an Plätzen | `schweizer-system-demo` (die Paarung selbst), Literaturhinweis unten |
 | **Elo-Erwartung ohne Remis** (Gewinnchance = Erwartung) | Echte Schachturniere haben viele Remis; wie der Gambit dann wirkt, ist **nicht gemessen** | – |
 | **Fester Tiebreak = Punkte, Gleichstand gemittelt** | Wertungen wie Buchholz ordnen Gleichstände anders; der Gambit kann dort eine andere Wirkung haben. Nicht gemessen | – |
 | **Bewertung nach dem mittleren Endplatz** | Wer nur den Turniersieg oder einen Preis sucht, bewertet anders; die Chance auf Platz 1 steht deshalb daneben. Ein Preis in der Mitte der Tabelle ist nicht gemessen | `bracket-seeding-demo` (Setzliste und Siegchance im K.-o.-System) |
@@ -269,7 +269,7 @@ mit der Standardabweichung $s_\Delta$ der $\Delta(\omega_f)$.
 
 **Orakel.** Für $n = 4$, $T = 2$ lässt sich $\mathbb E[\mathrm{Platz}(g)]$ durch Aufzählen aller Ergebnisse berechnen (die Paarung der zweiten Runde ist dann Sieger gegen Sieger und Verlierer gegen Verlierer); der Test vergleicht die Simulation damit.
 
-**Literatur** (nur nach Suchausschnitten bekannt, nicht im Volltext gelesen): Cseh, Führlich, Lenzner, „The Swiss Gambit“ (arXiv 2302.10595).
+**Literatur.** Á. Cseh, P. Führlich, P. Lenzner, „The Swiss Gambit“, [arXiv 2302.10595v1](https://arxiv.org/abs/2302.10595v1) (2023), gelesen ohne den Anhang. In ihrem Modell (Dutch BBP, Standardfall 32 Spieler und 5 Runden, Stärken gleichverteilt zwischen 1000 und 2600, der Spieler wählt die Partie gezielt) lohnt der Gambit, wenn die Ergebnisse vorab feststehen, und das begrenzt; bei gewürfelten Ergebnissen ist die mittlere Platzänderung mit ihrer besten Entscheidungsregel null. Ihr Modell ist ein anderes als das dieser Demo; keine Zahl ist übernommen.
         """
     )
 

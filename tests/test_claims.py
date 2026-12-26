@@ -4,6 +4,7 @@ Die Tabellen und Kernzahlen der README entstehen aus `numbers(grid)` in der Rund
 Die Messreihen selbst sind durch `test_grid.py` (Aufbau, Probe, Zählungen) und das Orakel (`test_oracle_swiss_gambit.py`) abgesichert. Jede Zahl nennt in der README ihre Bedingung
 (Feldgröße, Rundenzahl, Streuung, Zahl der Felder, Gambit-Runde und -Art) direkt daneben."""
 
+import re
 from pathlib import Path
 
 import pytest
@@ -156,7 +157,26 @@ def test_the_main_series_reproduces_the_pre_measurement_ordering(grid):
 
 def test_the_readme_names_the_test_count_and_the_runtime_section():
     assert "## Tests" in README and "## Verifikation" in README and "## Ehrliche Grenzen" in README and "## Befunde und Korrekturen gegenüber dem Plan" in README
-    assert "nicht im Volltext gelesen" in README
+    assert "arXiv 2302.10595v1" in README and "Suchausschnitt" not in README
+
+
+def test_every_verdict_count_and_pre_measurement_number_in_the_readme_is_the_current_one(grid):
+    """Nach dem Neu-Rechnen der Messreihe (Engine-Stand) darf an keiner Stelle der README eine Zahl des alten Standes stehen: die Zählung über die 36 Zellen und der Vergleich mit der Vormessung."""
+    n = numbers(grid)
+    t = n["tally_total"]
+    assert f"in **{t['worse']} von {n['tally_cells']}** Zellen gesichert schlechter, {t['better']} gesichert besser, {t['open']} offen." in README
+    assert re.findall(r"(\d+) von 36\b", README) == [t["worse"]] * len(re.findall(r"(\d+) von 36\b", README))
+    cells = {c["seat"]: c for c in ev.main_cells(grid, 1, C.KIND_LOSE)}
+    four = [cells[s] for s in (1, 4, 8, 16)]
+    honest, gambit = (" / ".join(ev.de(c[k]) for c in four) for k in ("hp", "gp"))
+    assert f"ehrlich {honest} gegen Gambit {gambit}, also Änderungen von {' / '.join(ev.signed(ev.d_mean(c)) for c in four)} Plätzen" in README
+    d = [ev.d_mean(c) for c in four]
+    se = [ev.d_se(c) for c in four]
+    assert f"hier sind es {ev.signed(min(d))} bis {ev.signed(max(d))}." in README
+    assert f"Standardfehler dieser vier Zellen sind {ev.de(min(se))} bis {ev.de(max(se))} Plätze" in README
+    before = (1.73, 2.02, 1.23, 1.85)
+    assert max(range(4), key=lambda i: abs(d[i] - before[i])) == 0 and "Der Unterschied liegt bei Setzplatz 1 am größten" in README
+    assert f"(Mittel aller Felder {n['example']['mean_change']})" in README
 
 
 def test_top_three_and_points_statements_of_the_readme_are_computed_from_the_grid(grid):

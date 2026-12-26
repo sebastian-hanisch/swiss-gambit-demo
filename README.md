@@ -32,7 +32,7 @@ Frage an die Paarungsregel, nicht an das Gefühl: Die Demo rechnet sie mit der e
 Der Plan (Notiz zur Linie, Vormessung M5, nicht in diesem Repo) nannte für 32 Spieler, 7 Runden, Elo-Streuung 150 und 300 gleiche Felder (Python-`random`, Zufallszahlen in der Reihenfolge der Partien): ehrlich 4,59 / 7,55 / 10,17 / 15,56 gegen Gambit 6,32 / 9,57 / 11,40 / 17,41 für Setzplatz 1 / 4 / 8 / 16
 und den Befund, dass die einfache Strategie in allen vier Fällen um 1,2 bis 2,0 Plätze schadet. Neu gemessen (SplitMix64, gemeinsame Zufallszahl je Partie, 300 Felder): siehe die erste Tabelle unten. Abweichungen und Ergänzungen:
 
-- **Richtung bestätigt, Größe leicht anders.** Neu gemessen, Niederlage in Runde 1 (Setzplatz 1 / 4 / 8 / 16): ehrlich 4,42 / 7,61 / 9,68 / 15,23 gegen Gambit 6,55 / 9,57 / 11,75 / 17,13, also Änderungen von +2,13 / +1,96 / +2,06 / +1,89 Plätzen statt der +1,73 / +2,02 / +1,23 / +1,85 der Vormessung (aus deren Zahlen gerechnet). Der Gambit schadet in allen vier Setzplätzen, wie die Vormessung es erwarten ließ; die Vormessung nannte „1,2 bis 2,0 Plätze“, hier sind es +1,89 bis +2,13. Der Unterschied liegt bei Setzplatz 8 am größten; die Standardfehler dieser Reihe sind 0,30 bis 0,46 Plätze, andere Felder und anderer Zufallsgenerator genügen also als Erklärung (eine Deutung, nicht eigens geprüft).
+- **Richtung bestätigt, Größe leicht anders.** Neu gemessen, Niederlage in Runde 1 (Setzplatz 1 / 4 / 8 / 16): ehrlich 4,58 / 7,38 / 10,10 / 15,44 gegen Gambit 6,65 / 9,21 / 11,65 / 17,37, also Änderungen von +2,07 / +1,83 / +1,55 / +1,92 Plätzen statt der +1,73 / +2,02 / +1,23 / +1,85 der Vormessung (aus deren Zahlen gerechnet). Der Gambit schadet in allen vier Setzplätzen, wie die Vormessung es erwarten ließ; die Vormessung nannte „1,2 bis 2,0 Plätze“, hier sind es +1,55 bis +2,07. Der Unterschied liegt bei Setzplatz 1 am größten; die Standardfehler dieser vier Zellen sind 0,33 bis 0,47 Plätze, andere Felder und anderer Zufallsgenerator genügen also als Erklärung (eine Deutung, nicht eigens geprüft).
 - **Andere Zufallszahlen.** Die Vormessung würfelte die Partien in der Reihenfolge der Paarungen (Python-`random`); hier hängt die Zufallszahl einer Partie nur an (Feld, Runde, Paar der Setzplätze), und der Generator ist SplitMix64 (plattformfest). Ehrlich und Gambit spielen dadurch dieselben Zahlen, wo sich dieselben Spieler treffen; die Zahlen sind nicht Zelle für Zelle mit der Vormessung vergleichbar.
 - **Neu gegenüber der Vormessung:** Gambit in Runde 2 und 3, die Art Remis, die Gegnerstärke, die Chance auf den alleinigen Turniersieg und auf Platz 1 bis 3, die Verteilung über die Felder, Setzplatz 2 und 32, Feldgrößen 16 und 24, Rundenzahlen 5 und 9, Streuungen 50, 100, 200 und 300. Zur Siegchance fand sich: Niederlage in Runde 1 senkt die alleinigen Turniersiege von Setzplatz 1 gesichert (37 → 1 von 300 (nur Gambit 1, nur ehrlich 37; seltener)); Remis nicht gesichert (37 → 49 von 300 (nur Gambit 40, nur ehrlich 28; offen)). In der Vormessung stand dazu nichts.
 - **„Remis“ in der Vormessung** meinte den gemittelten Gleichstand beim Endplatz; Remis in den Partien gab es dort ebenso wenig wie hier (außer dem absichtlichen der Art „Remis“).
@@ -56,7 +56,7 @@ Der Endplatz ist $1 + |\{i : P_i > P_g\}| + \tfrac12 |\{i \ne g : P_i = P_g\}|$ 
   Wanduhrzeit der Messreihen: 3386 s mit 10 Prozessen (gemessen beim Bau auf einem ausgelasteten Rechner, nicht verallgemeinerbar).
 - **„Gesichert“.** Das Mittel der Platzänderung liegt mehr als zwei Standardfehler von null entfernt (Standardfehler über die Felder, gepaart). Das ist eine Lesehilfe, keine Korrektur für die vielen Zellen.
 - **Live-Beispiel.** Ein Feld, zwei Turniere (ehrlich/Gambit), gemessen beim Bau auf einem ausgelasteten Rechner: 0,4 s (16 Spieler, 5 Runden) bis 3,7 s (32 Spieler, 9 Runden); dieselbe Rechnung wie je Feld der Messreihen (`field_cells`, Test `test_grid.py`). Das Beispiel-Feld der Voreinstellung ist das Feld der Hauptreihe, dessen Platzänderung für Setzplatz 1 (Runde 1, Niederlage) dem Mittel am nächsten liegt: Seed 1019, Platz 2,0 ehrlich, Platz 4,5 mit Gambit
-  (Mittel aller Felder +2,13); gewählt nach dem Mittel, nicht nach dem Aussehen.
+  (Mittel aller Felder +2,07); gewählt nach dem Mittel, nicht nach dem Aussehen.
 
 ## Befunde (gemessen, keine Behauptungen)
 
@@ -84,7 +84,7 @@ Bedingungen stehen in jeder Überschrift. Jede Tabellenzeile und jede Kernzahl d
 | 3 | Niederlage | 6 | 0 | 0 | +0,31 bis +2,65 | 0 / 3 / 3 |
 | 3 | Remis | 4 | 1 | 1 | -1,01 bis +2,05 | 1 / 5 / 0 |
 
-Das sind zusammen 36 Zellen: in **31 von 36** Zellen gesichert schlechter, 3 gesichert besser, 2 offen.
+Das sind zusammen 36 Zellen: in **30 von 36** Zellen gesichert schlechter, 2 gesichert besser, 4 offen.
 
 **Gegnerstärke** (Elo, Runde 1, 32 Spieler, 7 Runden, Streuung 150, 300 Felder; ehrlich / Gambit, dann Änderung; „nach der Gambit-Runde“ = Runden 2 bis 7):
 
@@ -149,7 +149,7 @@ das holt im Mittel nur einen Teil dieser Punkte zurück, und der Platz wird schl
 
 ## Ehrliche Grenzen
 
-- **Nur die einfache Strategie ist gemessen:** feste Runde (1 bis 3), feste Art (Niederlage oder Remis), keine Gegnerwahl. **Gezielte Gambits** (Zeitpunkt und Gegner nach dem Stand des Turniers) sind **nicht gemessen**; laut Suchausschnitten der Literatur (nicht im Volltext gelesen) können sie unter bestimmten Bedingungen nützen.
+- **Nur die einfache Strategie ist gemessen:** feste Runde (1 bis 3), feste Art (Niederlage oder Remis), keine Gegnerwahl. **Gezielte Gambits** (Zeitpunkt und Gegner nach dem Stand des Turniers) sind hier **nicht gemessen**; Cseh u. a. untersuchen sie in einem anderen Modell (siehe Literatur): bei zufälligen Ergebnissen im Mittel ohne Gewinn an Plätzen.
 - **Elo-Erwartung ohne Remis.** Gewinnchance = Elo-Erwartung, Remis nur absichtlich. Echte Turniere haben viele Remis; wie der Gambit dort wirkt, ist nicht gemessen.
 - **Tiebreaks.** Es zählen nur Punkte (Gleichstand gemittelt); Wertungen wie Buchholz sind nicht modelliert.
 - **Bewertung nach dem mittleren Endplatz,** dazu die Chance auf Platz 1 und auf Platz 1 bis 3. Wer ein Preisgeld an einem bestimmten Platz sucht, bewertet anders; das ist nicht gemessen.
@@ -159,7 +159,7 @@ das holt im Mittel nur einen Teil dieser Punkte zurück, und der Platz wird schl
 - **Gepaarte Zählung der Siegchance.** Das Urteil „häufiger / seltener“ für den alleinigen Turniersieg ist eine Vorzeichentest-Näherung (zwei Wurzeln aus der Zahl der abweichenden Felder), kein exakter Test, und bei wenigen Siegen (Setzplatz 4 und tiefer) fast immer „offen“.
 - **Beispiel-Feld.** Ein Feld ist ein Einzelfall (siehe Verteilung oben); die Messreihen sind vorgerechnet und ändern sich nicht mit den Reglern.
 - **Erklärungen als Deutung.** Dass schwächere Gegner den verlorenen Punkt nicht aufwiegen, ist die Lesart der Zahlen (Punkte und Gegnerstärke stehen in den Tabellen), keine Ursachenmessung.
-- **Nicht im Browser geprüft.** Die Abbildungen sind nur mit Streamlit-AppTest geprüft (kein Docker-/Linux-Lauf, keine Browser-Ansicht).
+- **Nicht im Browser geprüft.** Die Abbildungen sind nur mit Streamlit-AppTest geprüft (keine Browser-Ansicht).
 
 ## Bewusst nicht umgesetzt
 
@@ -170,9 +170,9 @@ das holt im Mittel nur einen Teil dieser Punkte zurück, und der Platz wird schl
 - **Kopie von `ss_scenario.py`:** nicht kopiert, weil die Datei die Matching-Engine (networkx) nachzieht; Elo-Erwartung und Mittelwert der Stärken sind neu geschrieben und per Test gegen die Quelle abgesichert.
 - **PDF-Export, Live-Messreihen in der App:** nicht umgesetzt (die Messreihen sind vorgerechnet).
 
-## Literatur (nicht im Volltext gelesen, nur Suchausschnitte)
+## Literatur
 
-- Cseh, Führlich, Lenzner: „The Swiss Gambit“, arXiv 2302.10595. Nach dem Suchausschnitt: Gambits im Schweizer System sind möglich, nützen aber nur bei hoher Vorhersagbarkeit der Ergebnisse, und der Gewinn ist begrenzt. Als Hinweis; Autoren, Titel und Nummer nach dem Suchausschnitt, nicht gegen den Volltext geprüft.
+- Á. Cseh, P. Führlich, P. Lenzner: „The Swiss Gambit“, [arXiv 2302.10595v1](https://arxiv.org/abs/2302.10595v1) (2023); gelesen ohne den Anhang. Sie simulieren Schachturniere mit dem Paarungsprogramm Dutch BBP, im Standardfall 32 Spieler und 5 Runden, Stärken gleichverteilt zwischen 1000 und 2600, und lassen einen Spieler gezielt wählen, in welcher Partie er verliert oder remisiert. Stehen die Ergebnisse vorab fest (Remis, wenn die Remiswahrscheinlichkeit mindestens 20 % ist, sonst gewinnt der Stärkere), gibt es solche Gelegenheiten, und der Gewinn ist begrenzt. Werden die Ergebnisse gewürfelt (Wahrscheinlichkeiten nach Milvang, mit Remis), ist die mittlere Platzänderung der Gambits, die ihre beste Entscheidungsregel (Welch-Test auf je 200 simulierte Fortsetzungen) vorschlägt, null: Im Mittel lohnen sie nicht. Ihr Modell ist ein anderes als das dieser Demo; keine Zahl ist übernommen.
 
 ## Verifikation
 
@@ -186,7 +186,7 @@ das holt im Mittel nur einen Teil dieser Punkte zurück, und der Platz wird schl
 
 ## Tests
 
-133 Tests, alle grün. Laufzeit seriell 110 s (Windows, Python 3.14, Test-venv), mit `pytest -n 6` (pytest-xdist) 53 s (jeweils am 18. November 2026 gemessen, die Last des Rechners schwankt). Den größten Teil der Zeit brauchen die AppTest-Läufe (jeder Regler an beiden Grenzen, jeder Knopf: je ein frischer App-Lauf mit sieben Abbildungen). Nicht geprüft: Linux-CI (Docker), Browser-Ansicht.
+135 Tests, alle grün. Laufzeit seriell 110 bis 173 s (Windows, Python 3.14, Test-venv; die Last des Rechners schwankt), mit `pytest -n 6` (pytest-xdist) 53 s (gemessen am 18. November 2026). Den größten Teil der Zeit brauchen die AppTest-Läufe (jeder Regler an beiden Grenzen, jeder Knopf: je ein frischer App-Lauf mit sieben Abbildungen). Die CI läuft auf Linux (GitHub Actions); nicht geprüft ist die Browser-Ansicht.
 
 ## Dateistruktur
 
