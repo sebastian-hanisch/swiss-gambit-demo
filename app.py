@@ -57,6 +57,17 @@ und der Expander **📐 Mathematische Formulierung**.
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/swiss-gambit-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Im Schweizer System spielen möglichst Spieler mit gleich vielen Punkten gegeneinander. Wer absichtlich eine frühe Partie verliert, kommt deshalb in eine Gruppe mit meist schwächeren Gegnern. Dieses Manöver heißt Swiss Gambit. Der Preis ist ein Punkt weniger, den man später wieder aufholen muss. Die Demo spielt dasselbe Turnierfeld einmal ehrlich und einmal mit dem Gambit nach und vergleicht den Endplatz über viele ausgedachte Felder. Gemessen ist nur eine einfache Strategie mit fester Runde, ohne Unentschieden in den übrigen Partien und ohne Zusatzwertungen. Das ist eine Rechnung unter diesen Annahmen und kein Rat für ein echtes Turnier.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/swiss-gambit-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert der Swiss Gambit", expanded=True):
     st.markdown(
         """
@@ -241,6 +252,25 @@ Die Engine kann bei wenigen Spielern und vielen Runden keine gültige Paarung fi
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/swiss-gambit-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind die Spielstärken aller Spieler, die Rundenzahl und die Paarungsregel. Gesucht ist, wie sich der Endplatz eines Spielers ändert, wenn er in einer frühen Runde absichtlich verliert oder Remis spielt.
+
+| Symbol | Bedeutung |
+|---|---|
+| $n$, $T$ | Zahl der Spieler und Zahl der Runden |
+| $R_s$ | Elo-Stärke des Spielers mit Setzplatz $s$; Setzplatz 1 ist der stärkste |
+| $g$, $r$ | Setzplatz des Gambit-Spielers und Runde des Gambits |
+| $E(a,b)$ | Gewinnchance von $a$ gegen $b$ nach den Elo-Zahlen |
+| $P_T(i)$ | Punkte von Spieler $i$ am Ende |
+| $\Delta$, $\bar\Delta$ | Platz mit Gambit minus Platz ehrlich in einem Feld, und das Mittel über alle Felder |
+| $\mathrm{SE}$ | Standardfehler dieses Mittels |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/swiss-gambit-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Gegeben** sind $n$ Spieler mit Stärken $R_1 \ge \dots \ge R_n$ (Setzplatz $s$ hat die Stärke $R_s$), eine Rundenzahl $T$ und die Paarungsregel $\Pi$ (FIDE Dutch): $\Pi$ ordnet dem Stand nach $t-1$ Runden die Paarungen der Runde $t$ zu.
