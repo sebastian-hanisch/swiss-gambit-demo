@@ -1,7 +1,6 @@
 # Der Swiss Gambit: lohnt es, im Schweizer System absichtlich zu verlieren? – Streamlit-Demo
 
-<!-- Live-Link nach dem Deploy hierher setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-swiss-gambit-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-swiss-gambit-demo.streamlit.app/)**
 
 Konzepte-Demo für die Website „Sebastian Hanisch – Operations Research und Machine Learning“, Teil der Linie „Wettbewerbsverzerrung erklärt“ (Bereich Wertung und Wahl), Ast **Anreize**: Wenn ein Regelwerk Spielern erlaubt, ihr Ergebnis selbst zu beeinflussen, lohnt sich das dann?
 Vehikel ist das **Schweizer System** mit der Paarungs-Engine der `schweizer-system-demo` (FIDE Dutch, wörtlich kopiert) und **Elo-Feldern**: 32 Spieler, 7 Runden, Stärken normalverteilt um 2000 mit Streuung 150. Ein gewählter Spieler **verliert in einer frühen Runde absichtlich**
